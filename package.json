@@ -1,0 +1,53 @@
+{
+  "name": "hexo-site",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "build": "hexo generate",
+    "clean": "hexo clean",
+    "deploy": "hexo deploy",
+    "server": "hexo server"
+  },
+  "hexo": {
+    "version": "7.3.0"
+  },
+  "dependencies": {
+    "@fancyapps/fancybox": "^3.5.7",
+    "butterfly-extsrc": "^1.1.6",
+    "element-ui": "^2.15.14",
+    "fs": "^0.0.1-security",
+    "hexo": "^7.3.0",
+    "hexo-blog-passwd": "^3.2.2",
+    "hexo-butterfly-extjs": "^1.4.10",
+    "hexo-cli": "^4.3.2",
+    "hexo-deployer-git": "^4.0.0",
+    "hexo-generator-archive": "^2.0.0",
+    "hexo-generator-category": "^2.0.0",
+    "hexo-generator-feed": "^3.0.0",
+    "hexo-generator-index-custom": "^1.1.1",
+    "hexo-generator-searchdb": "^1.5.0",
+    "hexo-generator-sitemap": "^3.0.1",
+    "hexo-generator-tag": "^2.0.0",
+    "hexo-generator-wayback": "^0.0.3",
+    "hexo-helper-live2d": "^3.1.1",
+    "hexo-renderer-ejs": "^2.0.0",
+    "hexo-renderer-kramed": "^0.1.4",
+    "hexo-renderer-marked": "^7.0.1",
+    "hexo-renderer-pug": "^3.0.0",
+    "hexo-renderer-stylus": "^3.0.1",
+    "hexo-server": "^3.0.0",
+    "hexo-tag-aplayer": "^3.0.4",
+    "hexo-tag-plugins": "^1.0.5",
+    "hexo-theme-butterfly": "^5.4.3",
+    "hexo-wordcount": "^6.0.1",
+    "js-yaml": "^4.1.0",
+    "path": "^0.12.7",
+    "quill": "^2.0.3",
+    "react-dom": "^19.1.1",
+    "vscode-web": "^1.91.1"
+  },
+  "devDependencies": {
+    "gulp": "^5.0.1",
+    "hexo-optimize": "^3.5.1"
+  }
+}
